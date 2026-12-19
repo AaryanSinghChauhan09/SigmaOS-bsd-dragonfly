@@ -1,6 +1,6 @@
 ---
 name: sigmaos-bsd-dragonfly-maintenance
-description: Maintain SigmaOS-bsd-dragonfly (system): SigmaOS component: SigmaOS-bsd-dragonfly
+description: "Maintain SigmaOS-bsd-dragonfly (system): SigmaOS component: SigmaOS-bsd-dragonfly"
 ---
 
 # SigmaOS-bsd-dragonfly Maintenance & Parity Skill
