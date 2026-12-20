@@ -1,6 +1,6 @@
 # SigmaOS-bsd-dragonfly
 
-SigmaOS component: SigmaOS-bsd-dragonfly
+BSD system persona for SigmaOS.
 
 ## Overview
 
