@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS component: SigmaOS-bsd-dragonfly
+- **Description:** BSD system persona for SigmaOS
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-bsd-dragonfly` · Version `0.1.0` · Kind `messaging` · Category `Messaging`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
